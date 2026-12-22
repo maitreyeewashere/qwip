@@ -1,0 +1,18 @@
+# data and credentials: never commit these
+*.nc
+*.h5
+*.hdf
+*.parquet
+data/
+.netrc
+_netrc
+.env
+*.token
+
+# python / notebooks
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
